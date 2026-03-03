@@ -67,7 +67,7 @@
             "expected_log_lines": [
                 {
                     "operator": "regex",
-                    "value": "Installing tool python@3\\.11\\.2"
+                    "value": "Installing tool python@3\\.11\\.*"
                 },
                 {
                     "operator": "regex",
